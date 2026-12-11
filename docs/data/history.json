@@ -1,55 +1,6 @@
 {
  "snapshots": [
   {
-   "date": "2026-09-10",
-   "events": {
-    "frankfurt": {
-     "min_flight_pp": 204.0,
-     "min_stay_pp_night": 51.71
-    },
-    "nice": {
-     "min_flight_pp": 141.0,
-     "min_stay_pp_night": 47.79
-    },
-    "gdansk": {
-     "min_flight_pp": 108.0,
-     "min_stay_pp_night": 22.31
-    },
-    "laic-sao-paulo": {
-     "min_flight_pp": 660.0,
-     "min_stay_pp_night": 32.25
-    },
-    "stuttgart": {
-     "min_flight_pp": 176.0,
-     "min_stay_pp_night": 71.67
-    },
-    "birmingham": {
-     "min_flight_pp": null,
-     "min_stay_pp_night": 58.67
-    },
-    "euic-london": {
-     "min_flight_pp": 168.0,
-     "min_stay_pp_night": 51.75
-    },
-    "lisbon": {
-     "min_flight_pp": 137.0,
-     "min_stay_pp_night": 29.17
-    },
-    "prague": {
-     "min_flight_pp": 75.0,
-     "min_stay_pp_night": 102.25
-    },
-    "bologna": {
-     "min_flight_pp": null,
-     "min_stay_pp_night": 33.72
-    },
-    "naic-chicago": {
-     "min_flight_pp": 730.0,
-     "min_stay_pp_night": 76.88
-    }
-   }
-  },
-  {
    "date": "2026-09-11",
    "events": {
     "frankfurt": {
@@ -4407,6 +4358,55 @@
     "naic-chicago": {
      "min_flight_pp": null,
      "min_stay_pp_night": 97.62
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "events": {
+    "frankfurt": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 146.36
+    },
+    "nice": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 1.43
+    },
+    "gdansk": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 14.31
+    },
+    "laic-sao-paulo": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 20.25
+    },
+    "stuttgart": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 61.17
+    },
+    "birmingham": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 81.5
+    },
+    "euic-london": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 37.77
+    },
+    "lisbon": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 19.89
+    },
+    "prague": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 27.5
+    },
+    "bologna": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 33.72
+    },
+    "naic-chicago": {
+     "min_flight_pp": null,
+     "min_stay_pp_night": 98.81
     }
    }
   }
