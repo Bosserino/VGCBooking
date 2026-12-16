@@ -4374,11 +4374,11 @@
     },
     "gdansk": {
      "min_flight_pp": null,
-     "min_stay_pp_night": 20.0
+     "min_stay_pp_night": 18.75
     },
     "laic-sao-paulo": {
      "min_flight_pp": null,
-     "min_stay_pp_night": 21.0
+     "min_stay_pp_night": 30.5
     },
     "stuttgart": {
      "min_flight_pp": null,
@@ -4390,11 +4390,11 @@
     },
     "euic-london": {
      "min_flight_pp": null,
-     "min_stay_pp_night": 37.7
+     "min_stay_pp_night": 39.75
     },
     "lisbon": {
      "min_flight_pp": null,
-     "min_stay_pp_night": 17.56
+     "min_stay_pp_night": 22.33
     },
     "prague": {
      "min_flight_pp": null,
