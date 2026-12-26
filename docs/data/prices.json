@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:36:44+00:00",
+ "generated_at": "2026-12-26T11:06:12+00:00",
  "origin": "ROM",
  "booking_session": true,
  "settings": {
@@ -65,9 +65,9 @@
     {
      "source": "airbnb",
      "name": "Soggiorno di gruppo in città - Fino a 10 persone",
-     "total_price": 3432.0,
-     "per_night": 1716.0,
-     "per_person_night": 245.14,
+     "total_price": 3207.0,
+     "per_night": 1603.5,
+     "per_person_night": 229.07,
      "review_score": 9.7,
      "review_count": "7",
      "distance_km": 0.76,
@@ -143,18 +143,6 @@
     },
     {
      "source": "airbnb",
-     "name": "Villa di lusso a Nizza",
-     "total_price": 16.0,
-     "per_night": 8.0,
-     "per_person_night": 1.14,
-     "review_score": 10.0,
-     "review_count": "9",
-     "distance_km": 1.55,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1005509055841592254"
-    },
-    {
-     "source": "airbnb",
      "name": "Casa provenzale con piscina e vista sul mare.",
      "total_price": 18.0,
      "per_night": 9.0,
@@ -168,9 +156,9 @@
     {
      "source": "airbnb",
      "name": "Villa Mont Boron",
-     "total_price": 19.0,
-     "per_night": 9.5,
-     "per_person_night": 1.36,
+     "total_price": 18.0,
+     "per_night": 9.0,
+     "per_person_night": 1.29,
      "review_score": 10.0,
      "review_count": "14",
      "distance_km": 1.86,
@@ -180,9 +168,9 @@
     {
      "source": "airbnb",
      "name": "Spazioso appartamento per 8 ospiti a Nizza",
-     "total_price": 685.0,
-     "per_night": 342.5,
-     "per_person_night": 48.93,
+     "total_price": 562.0,
+     "per_night": 281.0,
+     "per_person_night": 40.14,
      "review_score": 9.0,
      "review_count": "10",
      "distance_km": 1.54,
@@ -191,15 +179,27 @@
     },
     {
      "source": "airbnb",
-     "name": "Spazioso appartamento per 8 ospiti a Nizza",
-     "total_price": 685.0,
-     "per_night": 342.5,
-     "per_person_night": 48.93,
-     "review_score": 9.0,
-     "review_count": "10",
-     "distance_km": 1.54,
+     "name": "Piccolo paradiso con 4 camere accoglienti con aria condizionata",
+     "total_price": 730.0,
+     "per_night": 365.0,
+     "per_person_night": 52.14,
+     "review_score": 9.5,
+     "review_count": "13",
+     "distance_km": 0.51,
      "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1754221517373775937"
+     "url": "https://www.airbnb.it/rooms/1449224841055249132"
+    },
+    {
+     "source": "airbnb",
+     "name": "Loft Luxury Triplex Massena - A/C - 4 camere da letto",
+     "total_price": 756.0,
+     "per_night": 378.0,
+     "per_person_night": 54.0,
+     "review_score": 9.2,
+     "review_count": "108",
+     "distance_km": 0.89,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/877333481562382591"
     }
    ],
    "estimate_pp": {
@@ -259,9 +259,9 @@
     {
      "source": "airbnb",
      "name": "Appartamento vicino al centro storico di Danzica",
-     "total_price": 379.0,
-     "per_night": 189.5,
-     "per_person_night": 23.69,
+     "total_price": 378.0,
+     "per_night": 189.0,
+     "per_person_night": 23.62,
      "review_score": 8.7,
      "review_count": "12",
      "distance_km": 1.45,
@@ -271,9 +271,9 @@
     {
      "source": "airbnb",
      "name": "Appartamento sul mare",
-     "total_price": 803.0,
-     "per_night": 401.5,
-     "per_person_night": 50.19,
+     "total_price": 801.0,
+     "per_night": 400.5,
+     "per_person_night": 50.06,
      "review_score": 9.6,
      "review_count": "193",
      "distance_km": 1.44,
@@ -283,9 +283,9 @@
     {
      "source": "airbnb",
      "name": "Casa intima nel centro di Danzica con 6 camere da letto",
-     "total_price": 1188.0,
-     "per_night": 594.0,
-     "per_person_night": 74.25,
+     "total_price": 1184.0,
+     "per_night": 592.0,
+     "per_person_night": 74.0,
      "review_score": 9.2,
      "review_count": "47",
      "distance_km": 1.36,
@@ -295,9 +295,9 @@
     {
      "source": "airbnb",
      "name": "Ampio e accogliente appartamento di 105 mq.",
-     "total_price": 1284.0,
-     "per_night": 642.0,
-     "per_person_night": 80.25,
+     "total_price": 1281.0,
+     "per_night": 640.5,
+     "per_person_night": 80.06,
      "review_score": 9.5,
      "review_count": "49",
      "distance_km": 1.2,
@@ -307,9 +307,9 @@
     {
      "source": "airbnb",
      "name": "Appartamento Kamienica Legionów",
-     "total_price": 1493.0,
-     "per_night": 746.5,
-     "per_person_night": 93.31,
+     "total_price": 1489.0,
+     "per_night": 744.5,
+     "per_person_night": 93.06,
      "review_score": 9.8,
      "review_count": "20",
      "distance_km": 1.5,
@@ -319,9 +319,9 @@
     {
      "source": "airbnb",
      "name": "Happiness House - Balcone e grazioso giardino",
-     "total_price": 1626.0,
-     "per_night": 813.0,
-     "per_person_night": 101.62,
+     "total_price": 1622.0,
+     "per_night": 811.0,
+     "per_person_night": 101.38,
      "review_score": 9.9,
      "review_count": "75",
      "distance_km": 1.59,
@@ -331,7 +331,7 @@
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 47.38,
+    "stay": 47.24,
     "total": null
    },
    "errors": [
@@ -381,22 +381,46 @@
     },
     {
      "source": "airbnb",
-     "name": "Appartamento Santana 5",
-     "total_price": 116.0,
-     "per_night": 29.0,
-     "per_person_night": 29.0,
-     "review_score": 9.4,
-     "review_count": "36",
-     "distance_km": 1.72,
+     "name": "Monolocale accanto Expo Center Norte",
+     "total_price": 112.0,
+     "per_night": 28.0,
+     "per_person_night": 28.0,
+     "review_score": 9.0,
+     "review_count": "48",
+     "distance_km": 0.31,
      "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1506720994153565523"
+     "url": "https://www.airbnb.it/rooms/983912169085816254"
+    },
+    {
+     "source": "airbnb",
+     "name": "Jardim São Paulo | Metropolitana, Aria Condizionata, Wi-Fi 500mb",
+     "total_price": 126.0,
+     "per_night": 31.5,
+     "per_person_night": 31.5,
+     "review_score": 10.0,
+     "review_count": "83",
+     "distance_km": 1.96,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/1343005131514100330"
+    },
+    {
+     "source": "airbnb",
+     "name": "Monolocale per coppia vicino alla metro Santana",
+     "total_price": 127.0,
+     "per_night": 31.75,
+     "per_person_night": 31.75,
+     "review_score": 9.3,
+     "review_count": "19",
+     "distance_km": 1.71,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/1716714041972691444"
     },
     {
      "source": "airbnb",
      "name": "SanLoft | Expo Inn Tiete 02",
-     "total_price": 133.0,
-     "per_night": 33.25,
-     "per_person_night": 33.25,
+     "total_price": 132.0,
+     "per_night": 33.0,
+     "per_person_night": 33.0,
      "review_score": 9.7,
      "review_count": "60",
      "distance_km": 1.32,
@@ -406,38 +430,14 @@
     {
      "source": "airbnb",
      "name": "SanLoft | Expo Inn Tietê 03 - Preferito!",
-     "total_price": 134.0,
-     "per_night": 33.5,
-     "per_person_night": 33.5,
+     "total_price": 132.0,
+     "per_night": 33.0,
+     "per_person_night": 33.0,
      "review_score": 9.7,
      "review_count": "70",
      "distance_km": 1.45,
      "free_cancellation": true,
      "url": "https://www.airbnb.it/rooms/837740358141975403"
-    },
-    {
-     "source": "airbnb",
-     "name": "SanLoft | Expo Inn Tietê 01 -",
-     "total_price": 136.0,
-     "per_night": 34.0,
-     "per_person_night": 34.0,
-     "review_score": 9.8,
-     "review_count": "128",
-     "distance_km": 1.45,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/43460768"
-    },
-    {
-     "source": "airbnb",
-     "name": "Monolocale a Santana | Garage gratuito | Wi-Fi/1111",
-     "total_price": 136.0,
-     "per_night": 34.0,
-     "per_person_night": 34.0,
-     "review_score": 8.8,
-     "review_count": "15",
-     "distance_km": 1.72,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1776767581145624993"
     }
    ],
    "estimate_pp": {
@@ -490,10 +490,22 @@
    "stays": [
     {
      "source": "airbnb",
+     "name": "Appartamento Charmantes",
+     "total_price": 338.0,
+     "per_night": 169.0,
+     "per_person_night": 56.33,
+     "review_score": 9.8,
+     "review_count": "136",
+     "distance_km": 1.96,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/1486467861803101176"
+    },
+    {
+     "source": "airbnb",
      "name": "Accogliente appartamento con 2 camere da letto vicino all'aeroporto/fiera",
-     "total_price": 367.0,
-     "per_night": 183.5,
-     "per_person_night": 61.17,
+     "total_price": 371.0,
+     "per_night": 185.5,
+     "per_person_night": 61.83,
      "review_score": 9.7,
      "review_count": "26",
      "distance_km": 2.73,
@@ -502,15 +514,15 @@
     },
     {
      "source": "airbnb",
-     "name": "Appartamento Charmantes",
-     "total_price": 390.0,
-     "per_night": 195.0,
-     "per_person_night": 65.0,
-     "review_score": 9.8,
-     "review_count": "136",
-     "distance_km": 1.96,
+     "name": "Accogliente casa di campagna nella natura.",
+     "total_price": 555.0,
+     "per_night": 277.5,
+     "per_person_night": 92.5,
+     "review_score": 9.7,
+     "review_count": "282",
+     "distance_km": 2.85,
      "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1486467861803101176"
+     "url": "https://www.airbnb.it/rooms/7240022"
     },
     {
      "source": "airbnb",
@@ -527,26 +539,14 @@
     {
      "source": "airbnb",
      "name": "Design-Appartamento-Parcheggio-Fiera",
-     "total_price": 596.0,
-     "per_night": 298.0,
-     "per_person_night": 99.33,
+     "total_price": 592.0,
+     "per_night": 296.0,
+     "per_person_night": 98.67,
      "review_score": 9.6,
      "review_count": "48",
      "distance_km": 2.93,
      "free_cancellation": true,
      "url": "https://www.airbnb.it/rooms/1454965634619218511"
-    },
-    {
-     "source": "airbnb",
-     "name": "Accogliente casa di campagna nella natura.",
-     "total_price": 620.0,
-     "per_night": 310.0,
-     "per_person_night": 103.33,
-     "review_score": 9.7,
-     "review_count": "282",
-     "distance_km": 2.85,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/7240022"
     },
     {
      "source": "airbnb",
@@ -563,7 +563,7 @@
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 122.34,
+    "stay": 112.66,
     "total": null
    },
    "errors": [
@@ -603,9 +603,9 @@
     {
      "source": "airbnb",
      "name": "Camera verde per NEC BP pulse con parcheggio privato e aria condizionata",
-     "total_price": 487.0,
-     "per_night": 243.5,
-     "per_person_night": 81.17,
+     "total_price": 486.0,
+     "per_night": 243.0,
+     "per_person_night": 81.0,
      "review_score": 9.9,
      "review_count": "105",
      "distance_km": 2.31,
@@ -615,9 +615,9 @@
     {
      "source": "airbnb",
      "name": "Alder House - Una moderna e vivace casa con 4 camere da letto",
-     "total_price": 542.0,
-     "per_night": 271.0,
-     "per_person_night": 90.33,
+     "total_price": 540.0,
+     "per_night": 270.0,
+     "per_person_night": 90.0,
      "review_score": 9.6,
      "review_count": "57",
      "distance_km": 2.68,
@@ -627,9 +627,9 @@
     {
      "source": "airbnb",
      "name": "Agriturismo a Hampton Hill",
-     "total_price": 1771.0,
-     "per_night": 885.5,
-     "per_person_night": 295.17,
+     "total_price": 1765.0,
+     "per_night": 882.5,
+     "per_person_night": 294.17,
      "review_score": 9.8,
      "review_count": "398",
      "distance_km": 2.23,
@@ -639,7 +639,7 @@
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 162.34,
+    "stay": 162.0,
     "total": null
    },
    "errors": [
@@ -696,9 +696,9 @@
     {
      "source": "airbnb",
      "name": "Casa a schiera con 4 letti a Greenwich",
-     "total_price": 3263.0,
-     "per_night": 815.75,
-     "per_person_night": 81.58,
+     "total_price": 3254.0,
+     "per_night": 813.5,
+     "per_person_night": 81.35,
      "review_score": 10.0,
      "review_count": "19",
      "distance_km": 1.88,
@@ -707,27 +707,27 @@
     },
     {
      "source": "airbnb",
-     "name": "Elegante casa a schiera con 3 letti a Greenwich (Londra)",
-     "total_price": 3956.0,
-     "per_night": 989.0,
-     "per_person_night": 98.9,
-     "review_score": 9.3,
-     "review_count": "8",
-     "distance_km": 1.78,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/1684719603837296720"
-    },
-    {
-     "source": "airbnb",
      "name": "La casa di Wilkinson: perfetta per le famiglie quest'estate",
-     "total_price": 4008.0,
-     "per_night": 1002.0,
-     "per_person_night": 100.2,
+     "total_price": 3936.0,
+     "per_night": 984.0,
+     "per_person_night": 98.4,
      "review_score": 9.8,
      "review_count": "18",
      "distance_km": 0.73,
      "free_cancellation": true,
      "url": "https://www.airbnb.it/rooms/1270391494897185853"
+    },
+    {
+     "source": "airbnb",
+     "name": "Elegante casa a schiera con 3 letti a Greenwich (Londra)",
+     "total_price": 3945.0,
+     "per_night": 986.25,
+     "per_person_night": 98.62,
+     "review_score": 9.3,
+     "review_count": "8",
+     "distance_km": 1.78,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/1684719603837296720"
     },
     {
      "source": "booking.com",
@@ -780,7 +780,7 @@
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 326.32,
+    "stay": 325.4,
     "total": null
    },
    "errors": [
@@ -833,25 +833,13 @@
    ],
    "stays": [
     {
-     "source": "airbnb",
-     "name": "Casa Moura",
-     "total_price": 320.0,
-     "per_night": 160.0,
-     "per_person_night": 17.78,
-     "review_score": 9.0,
-     "review_count": "21",
-     "distance_km": 0.49,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/20954649"
-    },
-    {
      "source": "booking.com",
      "name": "LSA Mouraria by Numa",
      "total_price": 550.0,
      "per_night": 275.0,
      "per_person_night": 30.56,
      "review_score": 8.0,
-     "review_count": 1696,
+     "review_count": 1692,
      "distance_km": 0.9,
      "free_cancellation": true,
      "mobile_deal": false,
@@ -863,11 +851,11 @@
     {
      "source": "booking.com",
      "name": "Apartments Center Lisboa",
-     "total_price": 574.0,
-     "per_night": 287.0,
-     "per_person_night": 31.89,
+     "total_price": 572.0,
+     "per_night": 286.0,
+     "per_person_night": 31.78,
      "review_score": 8.2,
-     "review_count": 185,
+     "review_count": 187,
      "distance_km": 0.4,
      "free_cancellation": true,
      "mobile_deal": false,
@@ -883,7 +871,7 @@
      "per_night": 294.0,
      "per_person_night": 32.67,
      "review_score": 8.5,
-     "review_count": 329,
+     "review_count": 328,
      "distance_km": 1.4,
      "free_cancellation": true,
      "mobile_deal": false,
@@ -919,11 +907,27 @@
      "distance_km": 1.13,
      "free_cancellation": true,
      "url": "https://www.airbnb.it/rooms/7502722"
+    },
+    {
+     "source": "booking.com",
+     "name": "Loving Chiado",
+     "total_price": 669.0,
+     "per_night": 334.5,
+     "per_person_night": 37.17,
+     "review_score": 8.3,
+     "review_count": 868,
+     "distance_km": 1.0,
+     "free_cancellation": true,
+     "mobile_deal": false,
+     "genius_deal": true,
+     "unit_desc": null,
+     "multi_unit": false,
+     "url": "https://www.booking.com/hotel/pt/loving-chiado.it.html"
     }
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 35.56,
+    "stay": 61.12,
     "total": null
    },
    "errors": [
@@ -1074,9 +1078,9 @@
     {
      "source": "booking.com",
      "name": "Family 3",
-     "total_price": 1004.0,
-     "per_night": 502.0,
-     "per_person_night": 55.78,
+     "total_price": 1000.0,
+     "per_night": 500.0,
+     "per_person_night": 55.56,
      "review_score": 8.5,
      "review_count": 319,
      "distance_km": 1.7,
@@ -1157,10 +1161,22 @@
    "stays": [
     {
      "source": "airbnb",
+     "name": "Appartamento South Loop 3BD 2BA con balcone e parcheggio",
+     "total_price": 10.0,
+     "per_night": 2.5,
+     "per_person_night": 0.62,
+     "review_score": 9.9,
+     "review_count": "257",
+     "distance_km": 0.81,
+     "free_cancellation": true,
+     "url": "https://www.airbnb.it/rooms/52651881"
+    },
+    {
+     "source": "airbnb",
      "name": "Rifugio con 1 camera da letto, ascensore e palestra",
-     "total_price": 1589.0,
-     "per_night": 397.25,
-     "per_person_night": 99.31,
+     "total_price": 1585.0,
+     "per_night": 396.25,
+     "per_person_night": 99.06,
      "review_score": 8.6,
      "review_count": "25",
      "distance_km": 1.31,
@@ -1170,9 +1186,9 @@
     {
      "source": "airbnb",
      "name": "Accogliente appartamento nella Chinatown di Chicago",
-     "total_price": 1690.0,
-     "per_night": 422.5,
-     "per_person_night": 105.62,
+     "total_price": 1691.0,
+     "per_night": 422.75,
+     "per_person_night": 105.69,
      "review_score": 9.9,
      "review_count": "56",
      "distance_km": 1.66,
@@ -1182,9 +1198,9 @@
     {
      "source": "airbnb",
      "name": "Accogliente appartamento a Chinatown - 3 camere da letto, 2 bagni e 1 posto auto!",
-     "total_price": 1991.0,
-     "per_night": 497.75,
-     "per_person_night": 124.44,
+     "total_price": 1979.0,
+     "per_night": 494.75,
+     "per_person_night": 123.69,
      "review_score": 10.0,
      "review_count": "8",
      "distance_km": 1.45,
@@ -1194,9 +1210,9 @@
     {
      "source": "airbnb",
      "name": "2 camere da letto a South Loop vicino al centro e a McCormick Place",
-     "total_price": 2173.0,
-     "per_night": 543.25,
-     "per_person_night": 135.81,
+     "total_price": 2168.0,
+     "per_night": 542.0,
+     "per_person_night": 135.5,
      "review_score": 9.1,
      "review_count": "39",
      "distance_km": 1.91,
@@ -1206,31 +1222,19 @@
     {
      "source": "airbnb",
      "name": "Appartamento vicino a McCormick con palestra e spazio di lavoro",
-     "total_price": 2379.0,
-     "per_night": 594.75,
-     "per_person_night": 148.69,
+     "total_price": 2425.0,
+     "per_night": 606.25,
+     "per_person_night": 151.56,
      "review_score": 9.2,
      "review_count": "15",
      "distance_km": 1.12,
      "free_cancellation": true,
      "url": "https://www.airbnb.it/rooms/1603060372424425601"
-    },
-    {
-     "source": "airbnb",
-     "name": "Accogliente monolocale a McCormick Place con parcheggio | 4 posti letto",
-     "total_price": 2592.0,
-     "per_night": 648.0,
-     "per_person_night": 162.0,
-     "review_score": 9.5,
-     "review_count": "189",
-     "distance_km": 0.67,
-     "free_cancellation": true,
-     "url": "https://www.airbnb.it/rooms/711841142491970819"
     }
    ],
    "estimate_pp": {
     "flight": null,
-    "stay": 397.24,
+    "stay": 2.48,
     "total": null
    },
    "errors": [
